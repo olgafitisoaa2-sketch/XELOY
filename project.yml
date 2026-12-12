@@ -1,5 +1,4 @@
-
-:::writing{variant=“standard” id=“52719” title=“project.yml”}
+writing{variant=“standard” id=“52719” title=“project.yml”}
 name: XEL0Y
 
 options:
@@ -21,4 +20,3 @@ SWIFT_VERSION: 5.0
 TARGETED_DEVICE_FAMILY: 1
 GENERATE_INFOPLIST_FILE: YES
 INFOPLIST_KEY_CFBundleDisplayName: XEL0Y
-:::
