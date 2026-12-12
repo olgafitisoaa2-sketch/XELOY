@@ -1,5 +1,4 @@
-
-:::writing{variant=“standard” id=“73184” title=“build.yml”}
+writing{variant=“standard” id=“73184” title=“build.yml”}
 name: XEL0Y IPA Builder
 
 on:
